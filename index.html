@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OKÓ AYÓ | Ride & Logistics</title>
+  <meta name="description" content="OKÓ AYÓ — Safe, Affordable, Reliable rides and logistics services in Ogbomoso.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="oko">OKÓ</span> <span>AYÓ</span>
+    </div>
+    <div class="go-to">Your Go-To<br>Ride</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Need a Ride<br>Within <span>Ogbomoso?</span></h1>
+        <p>Safe, affordable and reliable transportation — right here in Ogbomoso.</p>
+        <div class="hero-actions">
+          <a href="#order" class="btn btn-red">Book a Ride</a>
+          <a href="#logistics" class="btn btn-outline">Logistics</a>
+        </div>
+      </div>
+      <img class="image" src="image/ChatGPT Image Aug 20, 2026, 12_21_48 PM.png" alt="">
+
+    </section>
+
+    <section class="trust-strip">
+      <span>Safe</span><i>|</i><span>Affordable</span><i>|</i><span>Reliable</span>
+    </section>
+
+    <section class="section" id="order">
+      <div class="section-heading">
+        <p class="section-label">BOOK NOW</p>
+        <h2>Place Your <span>Order</span></h2>
+        <p>Fill in your trip details and we'll prepare your request for WhatsApp.</p>
+      </div>
+
+      <div style="align-items: center;" class="order-layout">
+        <form id="orderForm" class="card">
+          <div class="service-tabs">
+            <button type="button" class="service-tab active" data-service="ride">🚗 Ride</button>
+            <button type="button" class="service-tab" data-service="logistics">📦 Logistics</button>
+          </div>
+
+          <input type="hidden" id="serviceType" value="ride">
+
+          <div id="rideFields">
+            <div class="field-grid">
+              <label>
+                Pickup Location
+                <input id="pickup" type="text" placeholder="e.g. Under G / LAUTECH Gate" required>
+              </label>
+              <label>
+                Destination
+                <input id="destination" type="text" placeholder="Where are you going?" required>
+              </label>
+            </div>
+
+            <div class="field-grid">
+              <label>
+                Trip Type
+                <select id="tripType">
+                  <option value="one-way">One-way</option>
+                  <option value="round-trip">Round trip</option>
+                </select>
+              </label>
+              <label>
+                Passengers
+                <select id="passengers">
+                  <option>1</option>
+                  <option>2</option>
+                  <option>3</option>
+                  <option>4</option>
+                  <option>5</option>
+                  <option>6</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="field-grid">
+              <label>
+                Date
+                <input id="rideDate" type="date" required>
+              </label>
+              <label>
+                Preferred Time
+                <input id="rideTime" type="time" required>
+              </label>
+            </div>
+          </div>
+
+          <div id="logisticsFields" class="hidden">
+            <div class="field-grid">
+              <label>
+                Pickup Location
+                <input id="logisticsPickup" type="text" placeholder="Where should we collect it?">
+              </label>
+              <label>
+                Delivery Location
+                <input id="logisticsDestination" type="text" placeholder="Where should we deliver it?">
+              </label>
+            </div>
+
+            <div class="field-grid">
+              <label>
+                Package Type
+                <select id="packageType">
+                  <option>Documents</option>
+                  <option>Food / Groceries</option>
+                  <option>Clothing</option>
+                  <option>Parcel</option>
+                  <option>Other</option>
+                </select>
+              </label>
+              <label>
+                Package Size
+                <select id="packageSize">
+                  <option>Small</option>
+                  <option>Medium</option>
+                  <option>Large</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              Logistics Notes
+              <textarea id="logisticsNotes" rows="3"
+                placeholder="Tell us anything we need to know about the delivery..."></textarea>
+            </label>
+          </div>
+
+          <label>
+            Customer Name
+            <input id="customerName" type="text" placeholder="Your name" required>
+          </label>
+
+          <label>
+            Phone Number
+            <input id="phone" type="number" placeholder="08012345678" required>
+          </label>
+
+          <label>
+            Additional Note
+            <textarea id="note" rows="3" placeholder="Any special instruction?"></textarea>
+          </label>
+
+          <button class="submit-btn" type="submit">
+            <span>Send Order on WhatsApp</span> <b>→</b>
+          </button>
+          <p class="form-note">You'll review the order on WhatsApp before sending it.</p>
+        </form>
+
+
+      </div>
+    </section>
+
+    <section class="logistics-banner" id="logistics">
+      <div>
+        <p class="section-label">MORE THAN RIDES</p>
+        <h2>Contact us for any of your <span>logistics needs...</span></h2>
+        <p>Need a parcel moved across town? Send us the details and we'll get back to you.</p>
+      </div>
+      <a href="#order" class="btn btn-red">Order Logistics</a>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <div class="brand"><span class="oko">OKÓ</span> AYÓ</div>
+    <p>Safe | Affordable | Reliable</p>
+    <a href="https://wa.me/2347078559046" target="_blank" rel="noopener">WhatsApp: 07078559046</a>
+    <small>© 2026 OKÓ AYÓ. Your Go-To Ride.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
