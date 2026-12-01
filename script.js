@@ -9,6 +9,7 @@ const tabs = document.querySelectorAll(".service-tab");
 const els = {
   name: document.getElementById("customerName"),
   phone: document.getElementById("phone"),
+  willingPay: document.getElementById("willingPay"),
   pickup: document.getElementById("pickup"),
   destination: document.getElementById("destination"),
   date: document.getElementById("rideDate"),
@@ -115,6 +116,13 @@ form.addEventListener("submit", (event) => {
 
   const name = na(els.name.value);
   const phone = na(els.phone.value);
+  const offer = Number(els.willingPay.value);
+
+  if (!Number.isFinite(offer) || offer < 3000) {
+    alert("Your offer must not be less than ₦3,000.");
+    els.willingPay.focus();
+    return;
+  }
 
   let message = "";
 
@@ -130,7 +138,7 @@ form.addEventListener("submit", (event) => {
       `*Passengers:* ${els.passengers.value}`,
       `*Date:* ${na(els.date.value)}`,
       `*Time:* ${na(els.time.value)}`,
-      `*Estimated Fare:* ${estimateFare()}`,
+      `*Customer's Offer:* ₦${Number(els.willingPay.value).toLocaleString("en-NG")}`,
       `*Note:* ${na(els.note.value)}`,
       "",
       "Please confirm availability and final fare. Thank you."
@@ -145,6 +153,7 @@ form.addEventListener("submit", (event) => {
       `*Delivery:* ${na(els.logisticsDestination.value)}`,
       `*Package:* ${els.packageType.value}`,
       `*Size:* ${els.packageSize.value}`,
+      `*Customer's Offer:* ₦${Number(els.willingPay.value).toLocaleString("en-NG")}`,
       `*Details:* ${na(els.logisticsNotes.value)}`,
       `*Note:* ${na(els.note.value)}`,
       "",
